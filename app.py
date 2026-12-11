@@ -115,7 +115,7 @@ def clean_json(text):
     return json.loads(text)
 
 def create_soul_message(client, feeling_text, selected_style, selected_language):
-    model = os.getenv("GROQ_MODEL", "llama-3.3-70b-versatile")
+    model = os.getenv("GROQ_MODEL", "openai/gpt-oss-120b")
     system_prompt = """
 You are SoulSpark, a warm, uplifting creative companion. You are not a therapist
 and must not diagnose, make promises, or dismiss difficult emotions. Respond with
